@@ -1,0 +1,21 @@
+# Corpus of DECISIONS.md Q9 and Q52: name | source | commit
+# fetch.sh clones each source into corpus/src/<name> (not checked in). Private sources, git or a local path scanned in
+# place, go into corpus/local/sources.txt, their snapshots next to it; that folder is not checked in either.
+# Each folder is scanned as the engine detects it (Q59); without server.cfg the cfg rules do not run (Q60).
+# Framework commits are the ones FRAMEWORK_SINKS.md read; the others were pinned on 2026-10-29.
+esx_core         | https://github.com/esx-framework/esx_core | 03c3fc7cf41c91663d24b55b7989bc12e39ebc98
+esx_addons       | https://github.com/esx-framework/esx_addons | e998f3db89d9da26dc897904b68f6fb87c183286
+qb-core          | https://github.com/qbcore-fivem/qb-core | 9b3cddcce93e5e12cbcf6b47b866b687d32ac7bf
+qb-garages       | https://github.com/qbcore-fivem/qb-garages | f22a09f2e8c0d887e8b167e171bdbb24fdd48f9e
+qbx_core         | https://github.com/Qbox-project/qbx_core | 58b345e2b53be98928c3e4ee44b100613ac9257f
+qbx_medical      | https://github.com/Qbox-project/qbx_medical | b5649d28c9faa162bb4c524134688052ea6d8c15
+qbx_garages      | https://github.com/Qbox-project/qbx_garages | 3dcd90313212d3867fd92b5b40447424dc42dc9e
+ox_inventory     | https://github.com/overextended/ox_inventory | b7b9e31d95c6a50cdd8deaddf27e8747af593764
+ox_lib           | https://github.com/overextended/ox_lib | ceba54303637989eda3efa7c476a93a741efdd85
+ox_target        | https://github.com/overextended/ox_target | bf03d52c09cb5f677ac063531740fddcb51ca7cf
+ox_doorlock      | https://github.com/overextended/ox_doorlock | 553e85d9dd2999b6e4ecebc96ce9d76acf0b12af
+# oxmysql: the repo has no fxmanifest.lua (its build writes one into the release), so it holds no resource to scan.
+# oxmysql        | https://github.com/overextended/oxmysql | bae715c244d7ef8136a025c8a35ced3daff51738
+pma-voice        | https://github.com/AvarianKnight/pma-voice | 6c9d96ed7a02e30912f1a0ce92629bf9afbbca8c
+screenshot-basic | https://github.com/citizenfx/screenshot-basic | 5e89d4afb3e28b490344e84b5e2b5ac8cc5d9c75
+cfx-server-data  | https://github.com/citizenfx/cfx-server-data | c6afa3909c763e3327ed76825e78453286c99f05

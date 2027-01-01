@@ -1,0 +1,24 @@
+# Public security fixes: name | source | commit of the fix | texts the scan shows more often before it than after it
+# fetch.sh puts both states into corpus/src/pairs/<name>-<commit>/{before,after}. `-`: the hole is found before, and
+# still suspected after, because the fix adds a check the scan does not read.
+# Left out: fixes in client or interface code (qb-adminmenu f5b18da, qb-inventory be07a90) and a new config switch
+# (qb-multicharacter 772f4f5).
+qb-ambulancejob    | https://github.com/qbcore-fivem/qb-ambulancejob    | 807e871c6fd0d0b0e1ee8e7a02f6738fae14cc9d | sec01.status
+qb-apartments      | https://github.com/qbcore-fivem/qb-apartments      | 3173a96587fc907f98c4623b87e85456ccfa9089 | sec12.store
+qb-busjob          | https://github.com/qbcore-fivem/qb-busjob          | ad7492746d5bde7fae5c96ca62c7b74474478e2e | sec09.reward
+qb-core            | https://github.com/qbcore-fivem/qb-core            | 091bcd2c3e92a8763883f7b8a010a7fd18321f03 | sec01.value
+qb-crafting        | https://github.com/qbcore-fivem/qb-crafting        | 9010132b26aa083c8515a4bc850949f6bf379469 | sec01.amount
+qb-fuel            | https://github.com/qbcore-fivem/qb-fuel            | 975b55de5c402d233ec957f144bc0596ed7a8aaa | sec01.price
+qb-garages         | https://github.com/qbcore-fivem/qb-garages         | a7bfa13a71ad814a90be00fa810434c115423ba9 | sec01.spawn
+qb-garages         | https://github.com/qbcore-fivem/qb-garages         | b80d509b2af6a317eac30670b392872dfb3d58a5 | sec12.record
+qb-houserobbery    | https://github.com/qbcore-fivem/qb-houserobbery    | 9afd3d03b116b423f0edfd7f01f1281f72c5cc6c | -
+qb-houses          | https://github.com/qbcore-fivem/qb-houses          | 5db9c265c5bf27a809514efdbfe74de3a52c46ba | sec12.record
+qb-inventory       | https://github.com/qbcore-fivem/qb-inventory       | 8a2daf64b776ef4323db0a9b71bc9f64aea92843 | sec12.record
+qb-mechanicjob     | https://github.com/qbcore-fivem/qb-mechanicjob     | 9dded685057f3516f4904628a208fee24d92f105 | -
+qb-radialmenu      | https://github.com/qbcore-fivem/qb-radialmenu      | 3fa42401c53254bd5e37f94ccd5afdb5e22a48ad | -
+qb-radialmenu      | https://github.com/qbcore-fivem/qb-radialmenu      | fac2565a789b07b13685d4c561d6e8c5e8b78b5b | sec12.relay
+qb-scrapyard       | https://github.com/qbcore-fivem/qb-scrapyard       | bcb987854a4d6911d64f80ee37ca754508488f52 | sec09.flood
+qb-taxijob         | https://github.com/qbcore-fivem/qb-taxijob         | 0d0565c663cd91c0771d8281d298de56b1168082 | sec01.amount
+qb-vehiclesales    | https://github.com/qbcore-fivem/qb-vehiclesales    | d3616d0bcc80aa649e4922b407b721259cee7d2b | sec12.record
+qb-vehicleshop     | https://github.com/qbcore-fivem/qb-vehicleshop     | e8652970aca3324d2a18a440f3d3871715338da8 | sec01.negative sec01.price sec01.spawn sec12.record
+qb-vineyard        | https://github.com/qbcore-fivem/qb-vineyard        | 02f53bc9f6ad70173fb863175eae63160f3afe71 | sec09.reward

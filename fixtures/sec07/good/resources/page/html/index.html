@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div id="app"><p v-text="notice.text"></p><p v-html="sanitize(notice.text)"></p></div>
+<script type="text/html"><b>message</b></script>
+<script>
+window.addEventListener('message', function (event) {
+    document.getElementById('title').textContent = event.data.title
+})
+</script>
+<script src="app.js"></script>
+</body>
+</html>

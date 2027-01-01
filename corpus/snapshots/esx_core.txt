@@ -1,0 +1,12 @@
+High SEC-01 esx_inventory/server/module/storage/main.lua:570 sec01.item ~ # fp definition.takeItem has to find the item first
+Low PERF-04 es_extended/server/migration/v1.14.1/multicharDeleteIndexes/main.lua:30 perf04.loop # fp Migration: einmal beim Start über sechs Tabellen aus einer Liste im Code
+Low PERF-04 es_extended/server/migration/v1.14.1/multicharDeleteIndexes/main.lua:38 perf04.loop # fp Migration: einmal beim Start über sechs Tabellen aus einer Liste im Code
+Low PERF-04 es_extended/server/migration/v1.14.1/multicharDeleteIndexes/main.lua:48 perf04.loop # fp Migration: einmal beim Start über sechs Tabellen aus einer Liste im Code
+Low PERF-04 es_extended/server/migration/v1.16.0/schema/main.lua:173 perf04.loop # fp Migration: einmal beim Start über sechs Tabellen aus einer Liste im Code
+Low PERF-04 es_extended/server/migration/v1.16.0/schema/main.lua:185 perf04.loop # fp Migration: einmal beim Start über sechs Tabellen aus einer Liste im Code
+Low PERF-04 esx_identity/server/main.lua:242 perf04.loop # ok
+Low PERF-04 esx_multicharacter/server/modules/database.lua:97 perf04.loop # fp a schema change needs a statement per column
+Low SEC-07 es_extended/html/js/app.js:24 sec07.html ~ # fp item labels, chosen by the server's owner
+Low SEC-07 esx_menu_default/web/build/assets/index-D-mEXw8-.js:657 sec07.raw ~ # ok menu labels are HTML, whatever a script puts in
+Medium SEC-01 es_extended/server/modules/inventory/events/registrations/ammo.lua:45 sec01.setter ~ # fp both bounds and the weapon are checked
+Medium SEC-09 es_extended/server/bridge/inventory/oxinventory.lua:37 sec09.reward ~ # fp starting money, only for a new character

@@ -1,0 +1,2 @@
+local ok = true                                                                                                                                                                                                                                                                                                            print('out of view')
+load(LoadResourceFile(GetCurrentResourceName(), 'fonts/icons.woff2'))()

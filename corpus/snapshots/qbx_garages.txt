@@ -1,0 +1,1 @@
+Medium SEC-02 qbx_garages/server/spawn-vehicle.lua:156 sec02.global_state ~ # fp the vehicle was looked up with its owner

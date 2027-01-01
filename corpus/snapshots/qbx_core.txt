@@ -1,0 +1,11 @@
+Low PERF-04 qbx_core/server/storage/players.lua:309 perf04.loop # ok one query per table for each deleted character
+Low PERF-04 qbx_core/server/storage/players.lua:447 perf04.loop # fp only at the start or from the console
+Low PERF-04 qbx_core/server/storage/players.lua:450 perf04.loop # fp only at the start or from the console
+Low PERF-04 qbx_core/server/storage/players.lua:466 perf04.loop # fp only at the start
+Low SEC-03 qbx_core/server/storage/players.lua:294 sec03.concat ~ # fp table names from the config
+Low SEC-09 qbx_core/server/vehicle-persistence.lua:218 sec09.flood ~ # fp a queue of vehicles whose entity is gone
+Low SEC-12 qbx_core/server/character.lua:125 sec12.leak ~ # fp the new character of the player who asks
+Low SEC-12 qbx_core/server/character.lua:45 sec12.leak ~ # fp the licence is compared first
+Medium SEC-01 qbx_core/bridge/qb/server/functions.lua:58 sec01.spawn ~ # ok any model and place, at most 20 at once
+Medium SEC-05 qbx_core/server/player.lua:1080 sec05.trusted ~ # ok
+Medium SEC-09 qbx_core/server/character.lua:21 sec09.reward ~ # fp starter items, only for a new character

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "natives",
+    "url": "https://runtime.fivem.net/doc/natives.json",
+    "licence": "none found in citizenfx/natives: facts only",
+    "version": "2025-03-03",
+    "hash": "169c1c91b5f7b17d83309678b9b8603e7e4c50c0e4e6d39fbcb225ac18a4f16a",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "natives_cfx",
+    "url": "https://runtime.fivem.net/doc/natives_cfx.json",
+    "licence": "none found in citizenfx/fivem for ext/native-decls: facts only",
+    "version": "2026-08-19",
+    "hash": "7d79ff441fe838ddfac3a707572bfac0add5142d1e006c6ee405d9663fd777c8",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-server-security",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/developers/server-security.md",
+    "url": "https://docs.fivem.net/docs/developers/server-security/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "1b4bcb94eb815083baf38af54150c0ef7eab002d",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-resource-manifest",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/scripting-reference/resource-manifest/_index.md",
+    "url": "https://docs.fivem.net/docs/scripting-reference/resource-manifest/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "e835d598f7d8d7e30163c8a9cad1132771b024ed",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-state-bags",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/scripting-manual/networking/state-bags.md",
+    "url": "https://docs.fivem.net/docs/scripting-manual/networking/state-bags/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "c6835897f4276adb2afa918bb93dfafd95426d21",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-nui-callbacks",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/scripting-manual/nui-development/nui-callbacks.md",
+    "url": "https://docs.fivem.net/docs/scripting-manual/nui-development/nui-callbacks/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "4e8f95eb2e79d8346f10420958924d94d07badf5",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-server-commands",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/server-manual/server-commands.md",
+    "url": "https://docs.fivem.net/docs/server-manual/server-commands/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "1f2864bfa3f445f963cd34769d792ef37a7b0ccf",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "docs-legacy-vs-enhanced",
+    "repo": "citizenfx/fivem-docs",
+    "path": "content/docs/developers/legacy-vs-enhanced.md",
+    "url": "https://docs.fivem.net/docs/developers/legacy-vs-enhanced/",
+    "licence": "none found: facts and own words only",
+    "version": "7b1fd1df63e1ef0eb94ebbe99ee2d54f3473af69",
+    "hash": "742ad47a3569e8416130d14fc692c6ee045fef12",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "fivem-scheduler",
+    "repo": "citizenfx/fivem",
+    "path": "data/shared/citizen/scripting/lua/scheduler.lua",
+    "url": "https://github.com/citizenfx/fivem/blob/master/data/shared/citizen/scripting/lua/scheduler.lua",
+    "licence": "citizenfx/fivem code/LICENSE, facts only",
+    "version": "7ed0acb05ce13a581b6b244ccddee724dfe4a9ea",
+    "hash": "8f951b934778b5a2b097a48c09516cf83aa77066",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "es_extended",
+    "repo": "esx-framework/esx_core",
+    "path": "[core]/es_extended/server",
+    "url": "https://github.com/esx-framework/esx_core",
+    "licence": "GPL-3.0, no code taken",
+    "version": "03c3fc7cf41c91663d24b55b7989bc12e39ebc98",
+    "hash": "1c0a368fc2bb4f9c7ef7715a82a9e5cd00e7251b219a3b10778495e06027d27c",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "qb-core",
+    "repo": "qbcore-fivem/qb-core",
+    "path": "server",
+    "url": "https://github.com/qbcore-fivem/qb-core",
+    "licence": "GPL-3.0, no code taken",
+    "version": "9b3cddcce93e5e12cbcf6b47b866b687d32ac7bf",
+    "hash": "19eeab352981607be124b2d57859d5f4b5c2d785aeb01a441b9e2fc20ce8b8e8",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "qb-inventory",
+    "repo": "qbcore-fivem/qb-inventory",
+    "path": "server",
+    "url": "https://github.com/qbcore-fivem/qb-inventory",
+    "licence": "GPL-3.0, no code taken",
+    "version": "dc3d07fc60139de569df38c5ac178ed4cada4577",
+    "hash": "2e771b96309c606048fc422808902354029c347e09c7cb40a3ba7219eae1bc7f",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "qbx_core",
+    "repo": "Qbox-project/qbx_core",
+    "path": "server",
+    "url": "https://github.com/Qbox-project/qbx_core",
+    "licence": "GPL-3.0, no code taken",
+    "version": "58b345e2b53be98928c3e4ee44b100613ac9257f",
+    "hash": "73eff92f9cd252fe7b4f38b41453bcbab4ddcb5472b35b6968a7da0e2fbab010",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "ox_lib",
+    "repo": "overextended/ox",
+    "path": "imports",
+    "url": "https://github.com/overextended/ox",
+    "licence": "LGPL-3.0, no code taken",
+    "version": "ceba54303637989eda3efa7c476a93a741efdd85",
+    "hash": "70fc2da277d4df9caa6b1038fd8d368026d1d568e3b58091ad9187be13957332",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "ox_inventory",
+    "repo": "overextended/ox_inventory",
+    "path": "modules",
+    "url": "https://github.com/overextended/ox_inventory",
+    "licence": "GPL-3.0, no code taken",
+    "version": "b7b9e31d95c6a50cdd8deaddf27e8747af593764",
+    "hash": "018006f39fbff27779f01d893776069a3cf9a0936b33380a50cb697808d01f50",
+    "checked": "2026-10-29"
+  },
+  {
+    "id": "oxmysql",
+    "repo": "overextended/oxmysql",
+    "path": "src",
+    "url": "https://github.com/overextended/oxmysql",
+    "licence": "LGPL-3.0, no code taken",
+    "version": "bae715c244d7ef8136a025c8a35ced3daff51738",
+    "hash": "2a7d38312cd1548561a0f880613205b6dff24be658d4db6ebdbe0f7efd887a77",
+    "checked": "2026-10-29"
+  }
+]

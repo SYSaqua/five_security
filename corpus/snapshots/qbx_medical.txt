@@ -1,0 +1,2 @@
+Medium PERF-08 qbx_medical/client/damage/apply-damage-effects.lua:19 perf08.vector # ok GetEntityForwardVector returns a vector, the native reads seven floats there
+Medium PERF-08 qbx_medical/client/wounding.lua:39 perf08.vector # ok GetEntityForwardVector returns a vector, the native reads seven floats there

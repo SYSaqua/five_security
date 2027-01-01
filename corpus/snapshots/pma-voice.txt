@@ -1,0 +1,1 @@
+Info PERF-07 pma-voice/server/module/phone.lua:7 perf07.grows ~ # ok a client can name channels without end, and nothing removes the empty ones

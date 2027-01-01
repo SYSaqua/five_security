@@ -1,0 +1,7 @@
+TriggerServerEvent("admin:kick", 1)
+RegisterCommand('plate', function(_, args)
+    SetVehicleNumberPlateText(GetVehiclePedIsIn(PlayerPedId(), false), args[1])
+end, false)
+RegisterCommand('test.status', function()
+    SetEntityHealth(PlayerPedId(), 200)
+end, false)

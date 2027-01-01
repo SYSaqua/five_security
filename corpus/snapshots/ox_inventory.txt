@@ -1,0 +1,7 @@
+Low SEC-09 ox_inventory/modules/inventory/server.lua:1558 sec09.flood ~ # fp goes to the players who have this inventory open
+Low SEC-09 ox_inventory/modules/inventory/server.lua:1688 sec09.flood ~ # ok each dropped item is announced to everyone
+Low SEC-09 ox_inventory/modules/inventory/server.lua:2564 sec09.flood ~ # fp goes to the players who have this inventory open
+Low SEC-09 ox_inventory/modules/inventory/server.lua:2639 sec09.flood ~ # fp goes to the players who have this inventory open
+Low SEC-09 ox_inventory/server.lua:336 sec09.flood ~ # fp goes to the players who have this inventory open
+Medium SEC-05 ox_inventory/modules/inventory/server.lua:2528 sec05.trusted ~ # ok the target sets invBusy itself
+Medium SEC-05 ox_inventory/modules/inventory/server.lua:2583 sec05.trusted ~ # ok the target sets invBusy itself

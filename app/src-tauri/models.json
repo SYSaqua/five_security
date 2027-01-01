@@ -1,0 +1,23 @@
+{
+  "checked": "2027-01-01",
+  "providers": [
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "models": [
+        { "id": "gemini-3.5-flash-lite", "input": 0.3, "output": 2.5, "max_output": 16384 },
+        { "id": "gemini-3.8-flash", "input": 1.5, "output": 7.5, "max_output": 16384 }
+      ],
+      "links": ["https://aistudio.google.com/apikey", "https://aistudio.google.com/docs/terms", "https://aistudio.google.com/docs/pricing"]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "models": [
+        { "id": "openai/gpt-oss-120b", "input": 0.33, "output": 0.71, "max_output": 5000 },
+        { "id": "openai/gpt-oss-20b", "input": 0.17, "output": 0.36, "max_output": 5000 }
+      ],
+      "links": ["https://console.groq.com/keys", "https://console.groq.com/settings/data-controls", "https://console.groq.com/docs/your-data", "https://console.groq.com/docs/legal/services-agreement"]
+    }
+  ]
+}

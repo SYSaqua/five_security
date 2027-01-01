@@ -1,0 +1,7 @@
+Info PERF-07 qb-core/server/events.lua:159 perf07.grows ~ # ok
+Low SEC-09 qb-core/server/commands.lua:294 sec09.flood ~ # ok
+Low SEC-09 qb-core/server/commands.lua:328 sec09.flood ~ # ok
+Medium SEC-01 qb-core/server/events.lua:276 sec01.spawn ~ # ok
+Medium SEC-07 qb-core/html/js/app.js:98 sec07.html ~ # ok
+Medium SEC-07 qb-core/html/js/drawtext.js:25 sec07.html ~ # ok
+Medium SEC-07 qb-core/html/js/drawtext.js:65 sec07.html ~ # ok

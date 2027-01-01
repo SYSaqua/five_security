@@ -1,0 +1,21 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+full_moon = { version = "3", features = ["cfxlua"] }
+rayon = "1.12.0"
+regex = "1.13.1"
+oxc_allocator = "=0.165.1"
+oxc_ast = "=0.165.1"
+oxc_ast_visit = "=0.165.1"
+oxc_parser = "=0.165.1"
+oxc_semantic = "=0.165.1"
+oxc_span = "=0.165.1"
+oxc_syntax = "=0.165.1"
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"

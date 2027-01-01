@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div id="app"><p v-html="notice.text"></p></div>
+<div id="title"></div>
+<!-- <script>window.onmessage = (e) => { document.body.innerHTML = e.data.text }</script> -->
+<script>
+window.addEventListener('message', function (event) {
+    document.getElementById('title').innerHTML = event.data.title
+})
+</script>
+<script src="app.js"></script>
+</body>
+</html>

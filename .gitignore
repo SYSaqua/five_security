@@ -1,0 +1,11 @@
+/.claude/
+/target/
+node_modules/
+/app/dist/
+/app/src-tauri/gen/schemas/
+/corpus/src/
+# Private: planning notes, customer resources and their findings
+/docs/plan/
+/corpus/local/
+# Replaced UI and its unlicensed fonts, kept locally
+/old-ui/

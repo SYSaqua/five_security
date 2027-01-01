@@ -1,0 +1,30 @@
+Low PERF-04 esx_addonaccount/server/main.lua:206 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_addonaccount/server/main.lua:258 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_addonaccount/server/main.lua:264 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_addonaccount/server/main.lua:73 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_addoninventory/server/main.lua:231 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_addoninventory/server/main.lua:93 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_adminmenu/server/actions.lua:196 perf04.loop # ok ein UPDATE pro Identifier eines Banns, WHERE identifier IN (...) wäre eine Abfrage
+Low PERF-04 esx_adminmenu/server/actions.lua:203 perf04.loop # ok ein UPDATE pro Identifier eines Banns, WHERE identifier IN (...) wäre eine Abfrage
+Low PERF-04 esx_adminmenu/server/actions.lua:217 perf04.loop # ok ein UPDATE pro Identifier eines Banns, WHERE identifier IN (...) wäre eine Abfrage
+Low PERF-04 esx_datastore/server/main.lua:134 perf04.loop # ok ein INSERT pro fehlendem Datastore beim Laden eines Spielers
+Low PERF-04 esx_datastore/server/main.lua:164 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_datastore/server/main.lua:170 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_datastore/server/main.lua:184 perf04.loop # ok eine Abfrage pro Konto, Inventar oder Datastore aus der Datenbank
+Low PERF-04 esx_datastore/server/main.lua:196 perf04.loop # ok ein INSERT pro Spieler und Datastore
+Low PERF-04 esx_garage/server/modules/migration.lua:194 perf04.loop # ok ein UPDATE pro Fahrzeug bei der Wiederherstellung beim Start
+Low PERF-07 esx_addoninventory/server/main.lua:140 perf07.broadcast # ok
+Low PERF-07 esx_adminmenu/server/main.lua:128 perf07.players # ok
+Low PERF-07 esx_adminmenu/server/main.lua:309 perf07.players # ok
+Low PERF-07 esx_death/server/main.lua:725 perf07.players # ok the player objects are at hand and fetched again
+Low PERF-07 esx_death/server/main.lua:757 perf07.players # ok the player objects are at hand and fetched again
+Low PERF-07 esx_death/server/main.lua:787 perf07.players # ok the player objects are at hand and fetched again
+Low PERF-07 esx_lscustom/server/main.lua:421 perf07.broadcast # ok one message per vehicle
+Low PERF-07 esx_scoreboard/server/module/main.lua:899 perf07.players # ok the player objects are at hand and fetched again
+Low PERF-07 esx_status/server/main.lua:196 perf07.players # fp the turns are spread over the interval
+Low SEC-04 esx_weather/ui/index.html:16 sec04.unpinned_script ~ # ok
+Low SEC-07 esx_joblisting/web/app.js:42 sec07.html ~ # fp the values are escaped before they get here
+Low SEC-09 esx_accessories/server/main.lua:41 sec09.only_pays ~ # fp the payment opens the session that esx_accessories:save needs
+Low SEC-12 esx_banking/server/main.lua:35 sec12.relay ~ # fp tells the target about a transfer that was paid
+Low SEC-13 esx_vehicleshop/server/main.lua:468 sec13.source # ok read inside the query callback
+Medium SEC-01 esx_status/server/main.lua:347 sec01.status ~ # ok by design without Config.AuthoritativeStatuses

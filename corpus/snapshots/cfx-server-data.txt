@@ -1,0 +1,7 @@
+Critical SEC-04 runcode/runcode_shared.lua:4 sec04.remote_code ~ # ok runs what a client sends by design, behind an ace
+Low PERF-02 baseevents/deathevents.lua:6 perf02.idle # ok prüft jedes Frame auf Tod, nichts davon muss jedes Frame laufen
+Low SEC-04 playernames/template/template.lua:147 sec04.dynamic_code ~ # fp template engine compiles its own templates
+Low SEC-04 playernames/template/template.lua:151 sec04.dynamic_code ~ # fp template engine compiles its own templates
+Low SEC-04 playernames/template/template.lua:161 sec04.dynamic_code ~ # fp template engine compiles its own templates
+Low SEC-12 runcode/runcode_web.lua:47 sec12.relay ~ # fp only who may run code reaches it
+Medium SEC-04 runcode/runcode.js:7 sec04.js_eval ~ # fp runcode runs code by design, behind rcon_password

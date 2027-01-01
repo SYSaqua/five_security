@@ -1,0 +1,4 @@
+Low PERF-04 ox_doorlock/server/convert.lua:123 perf04.loop # fp converts an old file once at the start
+Low SEC-09 ox_doorlock/server/main.lua:327 sec09.flood ~ # fp isAuthorised comes first
+Low SEC-13 ox_doorlock/server/main.lua:327 sec13.source # ok isAuthorised waits for the passcode
+Medium SEC-04 ox_doorlock/server/utils.lua:11 sec04.shell ~ # fp lists the files of its own folder
