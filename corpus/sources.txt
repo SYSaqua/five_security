@@ -1,7 +1,7 @@
-# Corpus of DECISIONS.md Q9 and Q52: name | source | commit
+# Corpus: name | source | commit
 # fetch.sh clones each source into corpus/src/<name> (not checked in). Private sources, git or a local path scanned in
 # place, go into corpus/local/sources.txt, their snapshots next to it; that folder is not checked in either.
-# Each folder is scanned as the engine detects it (Q59); without server.cfg the cfg rules do not run (Q60).
+# Each folder is scanned as the engine detects it; without server.cfg the cfg rules do not run.
 # Framework commits are the ones FRAMEWORK_SINKS.md read; the others were pinned on 2026-10-29.
 esx_core         | https://github.com/esx-framework/esx_core | 03c3fc7cf41c91663d24b55b7989bc12e39ebc98
 esx_addons       | https://github.com/esx-framework/esx_addons | e998f3db89d9da26dc897904b68f6fb87c183286

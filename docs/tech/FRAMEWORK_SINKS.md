@@ -1,7 +1,6 @@
 # Framework sinks and permission checks (SEC-01 / SEC-02)
 
-The data SEC-01/02 match against. How the rules use it: `DECISIONS.md` Q45 (entry points), Q46 (sinks), Q47 (permission
-checks).
+The data SEC-01/02 match against: entry points, sinks and permission checks.
 
 Read from source on 2026-10-29 (shallow clones of the default branch). Every row cites `path:line` in the repo
 and commit below. After a framework update, re-check the rows the rules use against the new commit.
@@ -22,7 +21,6 @@ and commit below. After a framework update, re-check the rows the rules use agai
 | QBBK | `qbcore-fivem/qb-banking` | `b2dee4e` | 2026-08-24 | accounts of a job: `AddMoney(accountName, amount, reason)` `server.lua:95`, `RemoveMoney` `:117`; qb-management has no such export any more |
 | QBXM | `Qbox-project/qbx_medical` | `b5649d2` | 2026-09-30 | |
 | QBXR | `Qbox-project/txAdminRecipe` | `0a12aa7` | 2026-10-21 | where Qbox grants the ACE `admin` |
-| FORK | a private server (local, no git) | ESX fork, `version '1.10.2'` | | renamed ESX fork on a real server |
 | ALL | local copies | es_extended `1.13.4`, qb-core `1.3.0`, qbx_core `1.24.0`, ox_inventory `2.48.0` | | copies in use, compared in §f |
 
 **Where ox_* lives now (GitHub API, 2026-10-29):** `CommunityOx/ox_inventory` is `archived: true` (last push
@@ -46,7 +44,6 @@ generated from (CFX) and the JSON feed the docs app loads (CFXJ). Both agree.
 | ESX | `ESX.Player(src)` (static player, from `@es_extended/imports.lua`) | `ESX.Player(source).addMoney(100)` | proxy; every method goes through `exports.es_extended:RunStaticPlayerMethod(src, method, …)` | ESX `imports.lua:149-170`, `server/classes/player/static.lua:4-16` |
 | ESX | `ESX.ExtendedPlayers(key, val)` | | static players | ESX `imports.lua:175` |
 | ESX | shared object | `ESX = exports["es_extended"]:getSharedObject()` or `@es_extended/imports.lua`; legacy `TriggerEvent("esx:getSharedObject", cb)` still handled | | ESX `imports.lua:4`, `shared/main.lua:6`, `shared/main.lua:10` |
-| ESX fork | renamed core | `local ESX = exports["my_core"]:getSharedObject()`; `ESX.GetPlayerFromId` keeps its name, so the accessor still matches. Detecting the framework by resource name (`es_extended`) misses it | | FORK `server/common.lua:21`, `server/functions.lua:307` |
 | QB | `QBCore.Functions.GetPlayer(source)` | `local Player = QBCore.Functions.GetPlayer(source)` | Player object (metatable class). Core methods callable both ways: `Player.Functions.AddMoney(…)` (dot, wrapper table) and `Player:AddMoney(…)` (colon, class method) | QB `server/functions.lua:46`; class `server/player.lua:36-46`; wrapper `server/player.lua:8-34` |
 | QB | `QBCore.Functions.GetPlayerByCitizenId(cid)` / `GetPlayerByLicense` / `GetPlayerByPhone` / `GetOfflinePlayerByCitizenId` | | Player | QB `server/functions.lua:57`, `:71`, `:78`, `:64` |
 | QB | core object | `local QBCore = exports['qb-core']:GetCoreObject()` | | QB `shared/main.lua:7-18` |
@@ -238,7 +235,7 @@ money is the item `'money'` in ESX/Qbox setups.
 - A check on `command.kick` also checks `command`: the object is split at each `.` and every parent is tested.
 - An allow on any level grants the levels below. A deny on any level wins over every allow ("deny trumps all").
 - `builtin.everyone` is part of every principal set, so `add_ace builtin.everyone <object> allow` opens it to all.
-- ESX `isAdmin()` / FORK `server/functions.lua:532` test the object `command` itself. Admin is whoever holds
+- ESX `isAdmin()` tests the object `command` itself. Admin is whoever holds
   `add_ace … command allow`; holding single `command.<name>` entries does not make a player admin, and a
   `command.quit deny` does not take it away.
 
@@ -254,7 +251,7 @@ Not in qbx_core. The Qbox txAdmin recipe writes `permissions.cfg` (QBXR `permiss
 
 Documented under [Server Commands](https://docs.fivem.net/docs/server-manual/server-commands/). Bool convar, default `false` (`:403`). When `true`, connecting players skip the Cfx.re
 ticket check (`:625`, `:790`). FxDK sets it for local servers (`citizen-server-fxdk/src/ServerInstance.cpp:115`).
-ESX and FORK then count every player as admin.
+ESX then counts every player as admin.
 
 ---
 
@@ -268,7 +265,7 @@ is then the target id passed to `TriggerClientEvent` / `xTarget.triggerEvent`.
 | ESX | revive | `exports.esx_death:Revive(src, reason)` | arg1 target | EXA `esx_death/server/main.lua:407`, export `:492`; used `esx_ambulancejob/server/main.lua:192` |
 | ESX | heal | `TriggerClientEvent('esx_ambulancejob:heal', target, type)` | arg2 target | EXA `esx_ambulancejob/server/main.lua:265` |
 | ESX | admin commands | `ESX.RegisterCommand('revive', 'admin', …)`, `ESX.RegisterCommand('reviveall', 'admin', …)` | | EXA `esx_death/server/main.lua:732`, `:753` |
-| ESX (old) / FORK | revive | `TriggerClientEvent('esx_ambulancejob:revive', target)`, `xTarget.triggerEvent('esx_ambulancejob:revive')` | target | FORK |
+| ESX (old) | revive | `TriggerClientEvent('esx_ambulancejob:revive', target)`, `xTarget.triggerEvent('esx_ambulancejob:revive')` | target | older versions, not in the commits above |
 | QB | revive | `TriggerClientEvent('hospital:client:Revive', target)` | arg2 target | QBA `server/main.lua:18`, `:207`, `:214`, `:402` |
 | QB | heal | `TriggerClientEvent('hospital:client:HealInjuries', target, 'full')`, `TriggerClientEvent('hospital:client:adminHeal', target)` | arg2 target | QBA `server/main.lua:19`, `:164`, `:444` |
 | QB | client-reachable | `RegisterNetEvent('hospital:server:RevivePlayer', function(playerId, isOldMan) …)` | arg1 target from client | QBA `server/main.lua:196` |
@@ -289,7 +286,7 @@ is then the target id passed to `TriggerClientEvent` / `xTarget.triggerEvent`.
 - **qb-core 1.3.0, qbx_core 1.24.0, ox_inventory 2.48.0:** the same export names as the commits in the header. qb-core
   still has `QBCore.Functions.AddItem`, which registers an item definition (`server/exports.lua:127`) and no player `AddItem`.
 - **Telling frameworks apart:** qbx_core declares `provide 'qb-core'` (`fxmanifest.lua:72`). A renamed ESX fork
-  (FORK) has no `provide`; only its export `getSharedObject` (`server/common.lua:21`) marks it as ESX.
+  has no `provide`. Only its export `getSharedObject` marks it as ESX.
 
 ---
 

@@ -68,8 +68,8 @@ npm run tauri dev      # run
 npm run tauri build    # installer
 ```
 
-Run the tests with `cargo test -p engine` and, in `app`, `npm test`. [docs/tech](docs/tech) explains the structure in
-German. `DECISIONS.md` and the Q numbers there refer to internal notes outside this repository.
+Run the tests with `cargo test -p engine` and, in `app`, `npm test`. [docs/tech](docs/tech) lists the sources
+behind the rules for backdoors, client values and permission checks.
 
 ## License
 
